@@ -12,9 +12,11 @@ The following document focuses specifically on the Year of the Bay Project, whic
 # Contents
 * [Intended Process and Outcomes](#intended-process-and-outcomes)
 * [What We Did](#what-we-did)
+
       [Recruiting people to the project](#recruiting-people-to-the-project)
       [Recruiting people to the project](#recruiting-people-to-the-project)
       [Recruiting people to the project](#recruiting-people-to-the-project)
+
 * [What We Did](#what-we-did)
 
 
