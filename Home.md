@@ -1,5 +1,8 @@
 # Metadata crowdsourcing v.1 wiki
 
+![CC BY-SA badge](https://licensebuttons.net/l/by-sa/3.0/88x31.png)
+This wiki is shared with [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
+
 This is where you'll find documentation about the work we did on the metadata crowdsourcing tools, affectionately known as History Mysteries on historypin.org. 
 
 The Year of the Bay project, undertaken in partnership with Stanford’s Center for Spatial and Textual Analysis in the Humanities, aimed to explore ways in which we could utilize Historypin for crowdsourcing in humanities research. One of the main themes of the project was to facilitate and measure community engagement amongst targeted groups, and providing a universal platform to share expert knowledge from these communities with a broader general audience. In this report I will outline project findings from the perspective of the Project Officer, the main facilitator of the project’s community outreach and engagement on Historypin. 
