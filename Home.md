@@ -13,10 +13,22 @@ The following document focuses specifically on the Year of the Bay Project, whic
 * [Intended Process and Outcomes](#intended-process-and-outcomes)
 * [What We Did](#what-we-did)
 * --[Recruiting people to the project](#recruiting-people-to-the-project)
-* --[Recruiting people to the project](#recruiting-people-to-the-project)
-* --[Recruiting people to the project](#recruiting-people-to-the-project)
-* [What We Did](#what-we-did)
-
+* —-[Media Outreach](#media-outreach)
+* —-[Analysis](#analysis)
+* [Encouraging People to Contribute](#encouraging-people-to-contribute)
+* —-[Pinning Events](#pinning-events)
+* —-[Drop-in pinning at the California Historical Society](#drop-in-pinning-at-the-california-historical-society)
+* —-[Analysis](#analysis-1)
+* —-[Solving Mysteries](#solving-mysteries)
+* —-[Analysis](#analysis-2)
+* —-[Overview](#overview)
+* [Collecting Data](#collecting-data)
+* —-[For site activity and general user engagement](#for-site-activity-and-general-user-engagement)
+* —-[For events and campaigns](#for-events-and-campaigns)
+* —-[At Community Sessions](#at-community-sessions)
+* —-[Behavioral Spreadsheet](#behavioral-spreadsheet)
+* —-[Analysis](#analysis-3)
+* [Conclusion](#conclusion)
 
 ## Intended Process and Outcomes
 
