@@ -6,7 +6,7 @@ The Year of the Bay project, undertaken in partnership with Stanford’s Center 
 
 
 # Contents
-
+[Intended Process and Outcomes](#intended-process-and-outcomes)
 
 The Year of the Bay project, undertaken in partnership with Stanford’s Center for Spatial and Textual Analysis in the Humanities, aimed to explore ways in which we could utilize Historypin for crowdsourcing in humanities research. One of the main themes of the project was to facilitate and measure community engagement amongst targeted groups, and providing a universal platform to share expert knowledge from these communities with a broader general audience. In this report I will outline project findings from the perspective of the Project Officer, the main facilitator of the project’s community outreach and engagement on Historypin. 
 
