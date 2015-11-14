@@ -2,9 +2,11 @@
 
 This is where you'll find documentation about the work we did on the metadata crowdsourcing tools, affectionately known as History Mysteries on historypin.org. 
 
+The Year of the Bay project, undertaken in partnership with Stanford’s Center for Spatial and Textual Analysis in the Humanities, aimed to explore ways in which we could utilize Historypin for crowdsourcing in humanities research. One of the main themes of the project was to facilitate and measure community engagement amongst targeted groups, and providing a universal platform to share expert knowledge from these communities with a broader general audience. In this report I will outline project findings from the perspective of the Project Officer, the main facilitator of the project’s community outreach and engagement on Historypin. 
+
 
 # Contents
-[[Intended Process and Outcomes|Intended Process and Outcomes]]
+
 
 The Year of the Bay project, undertaken in partnership with Stanford’s Center for Spatial and Textual Analysis in the Humanities, aimed to explore ways in which we could utilize Historypin for crowdsourcing in humanities research. One of the main themes of the project was to facilitate and measure community engagement amongst targeted groups, and providing a universal platform to share expert knowledge from these communities with a broader general audience. In this report I will outline project findings from the perspective of the Project Officer, the main facilitator of the project’s community outreach and engagement on Historypin. 
 
@@ -27,7 +29,7 @@ To deliver additional benefits to our partners on current/planned projects, incl
 
 The research and experiences of the Project Officer would help to inform this, as well as how the support needed differs among community groups, archives and museums, and individuals. By tracking outreach and engagement efforts over the course of the Year of the Bay project using various experimental recording methods, and encouraging participation in this crowdsourcing project, another goal was to make clear that the work contributed to real research efforts, provided immediate feedback that encouraged additional input, and shared analyzed data and ongoing findings with the community as often as is possible. We want the different types of community “actors” administering Historypin activities in the future to find what they are doing easier, more rewarding, more social, and more meaningful. 
 
-What We Did
+## What We Did
 
 While we did end up focusing on niche Bay Area groups and influential history bloggers from the outset, before engaging with these groups we spent a substantial amount of time experimenting with different outreach efforts. Also, outreach efforts such as press releases and magazine articles, aimed at more general audiences, were equally as important in boosting the project’s visibility and providing credibility to our outreach groups; such efforts required constant social media, a role that could not have existed independently of the Project Officer. And though we did not have substantial technical resources and manpower to administer regular in-person events such as pinning sessions, the Project Officer planned and administered these whenever possible. All of the above tasks, providing valuable user to researcher interaction, unfortunately did not always align with Year of the Bay’s second-year goal of getting as much content as possible; we learned over time that building new relationships, and developing existing ones, is a slow process requiring the building of trust combined with the right timing.   
 
