@@ -5,7 +5,7 @@ This wiki is shared with [CC BY-SA](https://creativecommons.org/licenses/by-sa/4
 
 This documents some of the work we did on metadata crowdsourcing tools, affectionately known as History Mysteries on historypin.org. The technology that we designed, prototyped, and tested in live projects (both Year of the Bay and Living With the Railroads), was based on work lead by Community Officer Kerri Young in coordination with Jon Christensen and the Center for Spatial and Textual Analysis team. 
 
-The following document focuses specifically on the Year of the Bay Project, which aimed to explore ways in which we could utilize Historypin for crowdsourcing in humanities research. One of the main themes of the project was to facilitate and measure community engagement amongst targeted groups, and providing a universal platform to share expert knowledge from these communities with a broader general audience. In this report I will outline project findings from the perspective of the Project Officer, the main facilitator of the project’s community outreach and engagement on Historypin. 
+The following document, written by [Kerri Young](http://www.shiftdesign.org.uk/people/kerri/) focuses specifically on the Year of the Bay Project, which aimed to explore ways in which we could utilize Historypin for crowdsourcing in humanities research. This gives the broader context of what the digital toolset required in terms of community engagement, as one of the main themes of the project was to facilitate and measure community engagement amongst targeted groups, and providing a universal platform to share expert knowledge from these communities with a broader general audience. In this report I will outline project findings from the perspective of the Project Officer, the main facilitator of the project’s community outreach and engagement on Historypin. 
 
 ![history mysteries](https://c1.staticflickr.com/1/661/23053904311_763c0a2576_z.jpg)
 
@@ -94,8 +94,8 @@ One successful engagement campaign occurred with Bay Nature Magazine, who we par
 
 Bay Nature ended up receiving many fantastic open submissions, depicting diverse activities on the Bay from swimming, boating, hiking, etc. The success of this contest is a prime example of the engagement we achieve when another group with a specific user-base champions our project through their own channels. This method also helps to greater incentivize participation, with Bay Nature able to offer cash prizes and magazine publication that we at Historypin could not otherwise offer. And though engagement did not happen on Historypin itself, participants were made aware that their photos would be added to our online archive to aid in our efforts at crowdsourcing.  
 
-[image2]
-The Bay Nature photo contest submission page.
+![image2](https://c1.staticflickr.com/1/677/22650514549_0ee05807ce_b.jpg)
+*The Bay Nature photo contest submission page*
 
 ### Analysis
 
@@ -146,15 +146,16 @@ The outcome of this experiment can partly be attributed to the fact that this pr
 
 An insightful social media experiment over the past few months has been the effort to crowdsource Year of the Bay photo mysteries. While media coverage showed us spikes in visitor traffic, the latter experiment did this as well as give us a more granular breakdown of online engagement with Year of the Bay content. 
 
-Before the launch of Year of the Bay’s mystery solving interface in November 2013, each week we picked photos pinned to the project that needed more metadata, and released them over social media as a #historymystery. This gave us the chance to reach out to specific local groups and individuals to collaborate on mystery-solving, which in turn has helped spread the word about our project to communities that otherwise may not have come across it. An example of one of the most fruitful collaborations around mysteries has been the instances of the Lost San Francisco Facebook page sharing our mysteries with its 20,000+ followers. As Historypin is a global entity, being able to tap into a community specifically geared toward local history, and in Lost San Francisco’s case local nostalgia, proves more fruitful in terms of user interaction over social media. A spike in views, shares, and “likes” in the hundreds, as well as dozens of meaningful comments around our Year of the Bay photos characterize these instances.
+Before the launch of Year of the Bay’s mystery solving interface in November 2013, each week we picked photos pinned to the project that needed more metadata, and released them over social media as a #historymystery. This gave us the chance to reach out to specific local groups and individuals to collaborate on mystery-solving, which in turn has helped spread the word about our project to communities that otherwise may not have come across it. An example of one of the most fruitful collaborations around mysteries has been the instances of the [Lost San Francisco](https://www.facebook.com/LostSanFrancisco) Facebook page sharing our mysteries with its 20,000+ followers. As Historypin is a global entity, being able to tap into a community specifically geared toward local history, and in Lost San Francisco’s case local nostalgia, proves more fruitful in terms of user interaction over social media. A spike in views, shares, and “likes” in the hundreds, as well as dozens of meaningful comments around our Year of the Bay photos characterize these instances.
 
+![image3](https://c2.staticflickr.com/6/5716/23016705266_bc2c48e5f4.jpg)
+*Example of how “Likes” and “Shares” skyrocket on our Facebook mystery posts when [shared by Lost San Francisco](https://www.facebook.com/photo.php?fbid=632692890074568&set=a.241705962506598.71381.192291707448024&type=1&theater)*
 
-Example of how “Likes” and “Shares” skyrocket on our Facebook mystery posts when shared by Lost San Francisco.
+![image4](https://c1.staticflickr.com/1/732/23053903981_048a17b786_z.jpg)
+*Example of the numerous meaningful comments for our pinned content when shared with popular nostalgia communities like Lost San Francisco*
 
-Example of the numerous meaningful comments for our pinned 
-content when shared with popular nostalgia communities like Lost San Francisco.
-
-An ideal for mystery-solving over social media: Groups that we target to solve mysteries in turn spread the word through their channels.
+![image5](https://c2.staticflickr.com/6/5802/23029198382_de68e8c642.jpg)![image6](https://c2.staticflickr.com/6/5783/22650514649_7c52911814.jpg)
+*An ideal for mystery-solving over social media: Groups that we target to solve mysteries in turn spread the word through their channels*
 
 I also cannot stress enough how much having an institutional partner in CHS helped during this early process of mystery-solving; during the time of our collaboration for Curating the Bay, they worked with me in sharing every mystery that we shared over social media with their own networks to maximize the daily reach of the posts. This helped give our project more credibility to those who were not familiar with us, as well as helping us to gain new followers and interactions. With future collaborators, laying down the framework for a social media strategy with them is very important in doing reciprocal outreach that will benefit both parties. 
 
@@ -166,10 +167,7 @@ In our time collaborating with CHS we also tried organizing a large hackathon st
 
 After targeted invitations to known Bay Area mappers and hackers (e.g. Burrito Justice), a group of about 50 people attended, a mixture of personally invited vs. open invites to the CHS member pool. Going through each photo one at a time on a projector, this mixed group worked collaboratively to solve date, location, and business information mysteries within them. Assigning tasks, collaborating on finding citations, and using a mixture of digital and analog research devices to look up information were some of the things we were able to adjust and experiment with to best collect data. 
 
-The results of a hackathon survey that we sent out to participants after the fact gave us some insightful feedback. Participants expressed a desire to be able to browse the photographs on their own devices at their own pace as opposed to on a projector, to break into groups to research certain parts of a photograph (not enough time for this), as well as having more available research tools at their disposal. They did however like how they could come and not only consume information, but contribute to the conversation, and a major incentive to attending was being able to see photographs rarely or never-before-seen.
-
-
-Excerpt from a summary of hackathon responses.
+While not a large sample size (with about 10 respondents), the results of a hackathon survey that we sent out to participants after the fact gave us some insightful feedback. Participants expressed a desire to be able to browse the photographs on their own devices at their own pace as opposed to on a projector, to break into groups to research certain parts of a photograph (not enough time for this), as well as having more available research tools at their disposal. They did however like how they could come and not only consume information, but contribute to the conversation, and a major incentive to attending was being able to see photographs rarely or never-before-seen.
 
 Corroborated by the survey, this event demonstrated how a specially invited audience can clash with open invitations. Those who had been to a hackathon before (most of our special invites) came prepared with laptops for research purposes, and many of those unfamiliar with this type of event did not. Those with laptops, the fastest methods of research, spearheaded the task of looking up information as questions came up, which alienated some of those without them who wanted to do the same. Because time during this event was at a premium, we did not have enough space in the program to break into groups to do research on each photo, an activity that could have solved this issue and made the event even more collaborative.
 
@@ -181,16 +179,18 @@ With the launch of our mystery-solving toolset within Year of the Bay in Septemb
 
 As with our original model of solving mysteries before the launch of this toolset, we invited people to use these new tools via social media. They are not discoverable on their own, especially since these tools are not site-wide on Historypin. As this was a new digital tool in the testing phases, there were many bugs and other obstacles that plagued the ability to easily solve mysteries. Firstly, the fact that registration is required to to use these tools has been a major obstacle to participation, as the many people who read about them via social media do not have Historypin accounts. From experience with our original endeavors at solving mysteries over social media, people would rather suggest via this platform than taking the extra step to visit Historypin, login or create an account, and add their comment. Also, the Historypin alert system does encourage conversations as well as social media platforms like Facebook and Twitter, where notifications are easily seen and received. If someone used the mystery-solving interface to comment on a photo, and another user saw this suggestion and wanted to corroborate that, if they left a comment there is no alert system in place to notify the other user. Thus, a conversation that could have happened on Historypin sputters out. The same goes for any comment that is made on Historypin; only the original user is notified about comments posted, but no subsequent commentators. Plus, the original pinner is only notified if he or she has an email associated with their Channel, which many users login via Facebook and Twitter do not. There are also frequent bugs in the Street View overlay tool, which is the only mystery-solving activity where people have to visit Historypin to “solve.” The others, like location or date, are usually suggested via social media.  Thus, many attempts to utilize this game-like interface in the mystery-solving process could not get off the ground with such barriers.  
 
-
-Mystery-solving toolset in Year of the Bay.
+![image6](https://c1.staticflickr.com/1/661/23053904311_763c0a2576_z.jpg)
+*Mystery-solving toolset in Year of the Bay*
 
 As one of the aims of the project was to generate media coverage in order to foster engagement, an example of this is our campaign to have people solve mysteries through the popular local online magazine The Bold Italic. Using neighborhood collections from the San Francisco Public Library, we launched a monthly collaboration to share the history of an SF neighborhood ahead of the Bold Italic’s “microhood” events. These posts, in which the SFPL provided an handful of hi-resolution images that the Project Officer subsequently pinned as mysteries, acted as both outreach and calls for engagement. Since these posts were more of a showcase for historic photographs, The Bold Italic could not provide too much detail about how the mystery-solving process worked and instead linked back to the Year of the Bay project page.  
 
-Example of the Bold Italic promoting our project on their website, with links back to our project page.
+![image7](https://c2.staticflickr.com/6/5653/22419969334_06253bb00f_b.jpg)
+*Example of the Bold Italic promoting our project on [http://www.thebolditalic.com/articles/4293-dogpatch-in-the-early-1900s](their website), with links back to our project page*
 
 As a result, each time The Bold Italic posted these collaborative articles, the Year of the Bay homepage saw large spikes in visitors, but no one participated actively after that. With each post, I added a tout on the main page with short instructions for solving mysteries, so that new visitors would clearly know what to do. Thus, without targeting groups to solve these particular mysteries, these pieces of positive press did not lead to participation. Since these collaborations with the Bold Italic are monthly, in future I would like to experiment more in the inevitable social media follow-up that we need to do to promote these posts. With collaborators such as The Bold Italic, simply agreeing to post about our project and ask people to solve mysteries back on our site is a large favor; in instances such as these, we need to find different ways of of incentivizing the mystery-solving process while using positive media coverage. 
 
-Analytics for January 2013 showing viewing spikes for the Year of the Bay main page, as a result of Lost San Francisco sharing our mystery post over Facebook and then an article on Dogpatch mysteries published in collaboration with the Bold Italic.
+![image8](https://c1.staticflickr.com/1/621/23053904101_465acd267d_b.jpg)
+*Analytics for January 2013 showing viewing spikes for the Year of the Bay main page, as a result of Lost San Francisco sharing our mystery post over Facebook and then an article on Dogpatch mysteries published in collaboration with the Bold Italic.*
 
 ### Analysis
 
@@ -219,11 +219,11 @@ That being said, we cannot discount cold outreach in general; rather, we can per
 ### For site activity and general user engagement
 The main way that we are tracking user engagement around the project is through Google Analytics. With an account specifically set-up through Historypin’s main Google Analytics account to specifically track the Year of the Bay main page, the Project Officer is able to review and annotate daily site usage and spikes in page views during event campaigns. Also, we are able to track interactions with the Year of the Bay Twitter account through Sparkwise and Buffer, in addition to daily use of Tweetdeck. Facebook has it’s own set of analytics tools built-in to its site, which a page admin (Project Officer) can use to track page usage, likes, shares, and post views among other things. 
 
+![image9](https://c2.staticflickr.com/6/5647/23042729485_2990494fb9_b.jpg)
+*An example of Buffer analytics for the Year of the Bay Twitter account.*
 
-An example of Buffer analytics for the Year of the Bay Twitter account.
-
-
-An example of Sparkwise analytics for our Year of the Bay Twitter account.
+![image10](https://c2.staticflickr.com/6/5715/22650514379_85c97a50cf_b.jpg)
+*An example of Sparkwise analytics for our Year of the Bay Twitter account.*
 
 
 ### For events and campaigns
