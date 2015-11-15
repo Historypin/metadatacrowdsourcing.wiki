@@ -7,7 +7,7 @@ This documents some of the work we did on metadata crowdsourcing tools, affectio
 
 The following document focuses specifically on the Year of the Bay Project, which aimed to explore ways in which we could utilize Historypin for crowdsourcing in humanities research. One of the main themes of the project was to facilitate and measure community engagement amongst targeted groups, and providing a universal platform to share expert knowledge from these communities with a broader general audience. In this report I will outline project findings from the perspective of the Project Officer, the main facilitator of the project’s community outreach and engagement on Historypin. 
 
-[history mystery image]
+![history mysteries](https://c1.staticflickr.com/1/661/23053904311_763c0a2576_z.jpg)
 
 # Contents
 * [Intended Process and Outcomes](#intended-process-and-outcomes)
@@ -81,7 +81,7 @@ Drumming up positive media coverage, as well as social media outreach, was very 
 
 In another attempt to reach more general audiences, I collaborated with the popular local magazine The Bold Italic early this year to create posts featuring the history of individual neighborhoods in San Francisco (also part of our campaign to solve local mysteries, which I will discuss in more detail). These posts used photos pinned to our project by the San Francisco Public Library, who graciously shared higher resolution photos for this purpose. I also wrote an article about a plan for San Francisco that was never carried out, again using the opportunity to share SFPL photos pinned to the project. After the release of these posts, as with the Stanford News Service and Associated Press stories, there were large spikes in traffic to the Year of the Bay project pages. While there was positive social media engagement in the form of hundreds of likes, comments, and shares about these articles (over Year of the Bay and The Bold Italic’s social media feeds), this did not translate into participation within our project.   
 
-IMAGE1
+![image1](https://c2.staticflickr.com/6/5667/22421560623_c6a95040c6_b.jpg)
 
 _Google Analytics for the Year of the Bay project, showing a large spike in visits on February 6, 2014 after The Bold Italic published Kerri’s article “The San Franciscos That Never Got Built.” _
  
